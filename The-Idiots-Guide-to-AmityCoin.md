@@ -90,6 +90,29 @@ The binaries will be in the `src` folder when you are complete.
 
 <details>
     <summary><i>Using AmityCoin</i></summary>
+
+#### Loading a daemon & Start mining
+
+![alt text](https://github.com/Mitoshi-Jackamoto/docs/blob/master/images/load-daemon.png "Loading the daemon")
+
+If you've pulled your source from the development  branch, our default branch, then you will have to load the daemon with `--dev-mode` on all the executable files. To begin then, you'll want to direct yourself to wherever you cloned `amitycoin` and within `amitycoin/build/src` is where your binaries will be if you compiled it yourself and then load the daemon with `sudo ./AmityCoind --dev-mode` - *Some machines may not need `sudo`*. 
+
+![alt text](https://github.com/Mitoshi-Jackamoto/docs/blob/master/images/dev-mode-warning.png "--dev-mode")
+
+This is a nice little warning, not an error, that you've got the development binaries so things may not be perfect.
+
+![alt text](https://github.com/Mitoshi-Jackamoto/docs/blob/master/images/syncing.png "Grab a coffee")
+
+When you're syncing, our network will advise you to grab a coffee because this may take some time depending how long it has been since the time it was synced.
+ 
+![alt text](https://github.com/Mitoshi-Jackamoto/docs/blob/master/images/full-sync.png "Fully synced")
+
+Did you enjoy that coffee? Well done, you're fully synced with the AmityCoin network and you're now able to use it.
+
+![alt text](https://github.com/Mitoshi-Jackamoto/docs/blob/master/images/mining.png "Mining")
+
+Next, you'll need to open up a new terminal and relocate to `amitycoin/build/src` (or right click your open daemon terminal and click `new window`). You'll also need to load the miner with `--dev-mode`. Assign your threads with ``--threads=` and run `--log-level=3` so you can what your miner is doing. You will be able to see submitted blocks from here too.
+
 </details>
 
 <details>

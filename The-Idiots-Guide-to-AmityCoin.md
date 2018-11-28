@@ -117,6 +117,41 @@ Next, you'll need to open up a new terminal and relocate to `amitycoin/build/src
 
 <details>
     <summary><i>Creating a transaction</i></summary>
+
+#### Make a transaction with a payment ID
+
+So first things first, **remember to keep your daemon running and fully synced with the AmityCoin network!**
+
+![alt text](https://github.com/Mitoshi-Jackamoto/docs/blob/master/images/load-zedwallet.png "Load up zedwallet")
+
+As you can, I've directed myself to where I built the binaries for AmityCoin which is located within `amitycoin/build/src` and then I've loaded zedwallet with the `--dev-mode` flag because I've cloned the development branch which is why as soon as you load it, we have a warning saying things might be a little buggy but don't worry about your coins. As our very own Morpheus says "Thats the beautiful thing about the blockchain - Your its either been sent or its not" so you wouldnt have to worry about *loosing coins* because that wont happen.
+
+![alt text](https://github.com/Mitoshi-Jackamoto/docs/blob/master/images/open-wallet.png "Open a wallet")
+
+Because I already have already imported my wallet - I can click `open` to get into my wallet. Newer users may have to import or create a new wallet to use. When your wallet is loaded, it will start syncing with AmityCoin network looking for the transactions (tx's) that belong to you. As you can see, I've not had a payment or mined a block since I last checked. Let the wallet finish syncing to proceed, this shouldn't take that long.
+
+![alt text](https://github.com/Mitoshi-Jackamoto/docs/blob/master/images/check-balance.png "Are we rich or are we poor")
+
+You can either type `3` or `balance` to view your balance, we're just making sure we have the funds in our wallet before we continue to send and work out the network fee we add to the amount we're sending (0.0010). As you can see I have 8,078.0777 AMIT so I have enough to send.
+
+![alt text](https://github.com/Mitoshi-Jackamoto/docs/blob/master/images/transfer.png "Lets begin to send")
+
+Now you type either `7` or `transfer` to begin with making your transaction.
+
+![alt text](https://github.com/Mitoshi-Jackamoto/docs/blob/master/images/where-to-send.png "RAINNNN")
+
+I'm going to fill my AmityCoin Discord TipJar up by depositing to it from zedwallet. As you can, we are provided an address and a payment ID. A payment ID is used in private cryptocurrencies so we/they know where the funds have come from, without this a transaction is untraceable.
+
+![alt text](https://github.com/Mitoshi-Jackamoto/docs/blob/master/images/making-a-payment.png "Lets type some info")
+
+Now we head back over to zedwallet and proceed filling in the correct information we need to make this payment successful. We start with an address we want to send to followed by the payment ID (You dont always have to use one - If one is provided then **you need to use it**). Once you've made sure that information is right, enter an amount that you want to send and decide on a network fee, as we're only sending a little tiny amount of AMITs we can use the default network fee of 0.0010. Once you confirm everything is right, you're given a transaction hash where you can check https://explorer.getamitycoin.org/ to see more information.
+
+![alt text](https://github.com/Mitoshi-Jackamoto/docs/blob/master/images/recieved.png "Viola")
+
+When you've made a payment, after a block has passed in the network (2 minutes) you're payment will be confirmed and sent to wherever you sent it too. 
+
+Well done! You've completed the *nix tutorial. Now share that knowledge of AmityCoin. 
+
 </details>
 </details>
 

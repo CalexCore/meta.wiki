@@ -124,7 +124,7 @@ So first things first, **remember to keep your daemon running and fully synced w
 
 ![alt text](https://github.com/Mitoshi-Jackamoto/docs/blob/master/images/load-zedwallet.png "Load up zedwallet")
 
-As you can, I've directed myself to where I built the binaries for AmityCoin which is located within `amitycoin/build/src` and then I've loaded zedwallet with the `--dev-mode` flag because I've cloned the development branch which is why as soon as you load it, we have a warning saying things might be a little buggy but don't worry about your coins. As our very own Morpheus says "Thats the beautiful thing about the blockchain - Your its either been sent or its not" so you wouldnt have to worry about *loosing coins* because that wont happen.
+As you can, I've directed myself to where I built the binaries for AmityCoin which is located within `amitycoin/build/src` and then I've loaded zedwallet with the `--dev-mode` flag because I've cloned the development branch which is why as soon as you load it, we have a warning saying things might be a little buggy but don't worry about your coins. As our very own Morpheus says "Thats the beautiful thing about the blockchain - Your funds have  either been sent or its not" so you wouldnt have to worry about *loosing coins* because that wont happen.
 
 ![alt text](https://github.com/Mitoshi-Jackamoto/docs/blob/master/images/open-wallet.png "Open a wallet")
 
